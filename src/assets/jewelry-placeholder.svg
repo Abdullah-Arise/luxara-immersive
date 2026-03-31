@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="steelOuter" x1="220" y1="230" x2="980" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E6E8EC"/>
+      <stop offset="0.32" stop-color="#8E949D"/>
+      <stop offset="0.5" stop-color="#F4F7FA"/>
+      <stop offset="0.72" stop-color="#757C85"/>
+      <stop offset="1" stop-color="#D7DBE1"/>
+    </linearGradient>
+    <linearGradient id="steelInner" x1="320" y1="330" x2="900" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAFCFF"/>
+      <stop offset="0.35" stop-color="#9FA6AF"/>
+      <stop offset="0.65" stop-color="#DDE1E7"/>
+      <stop offset="1" stop-color="#7D848E"/>
+    </linearGradient>
+    <radialGradient id="glassCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 600) rotate(90) scale(250)">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="0.5" stop-color="#D5DBE5" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#C6CCD7" stop-opacity="0.04"/>
+    </radialGradient>
+    <radialGradient id="highlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(510 470) rotate(49) scale(320 220)">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="90" y="90" width="1020" height="1020" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softGlow)" opacity="0.35">
+    <circle cx="600" cy="600" r="320" stroke="#DDE3ED" stroke-width="82"/>
+  </g>
+
+  <circle cx="600" cy="600" r="320" stroke="url(#steelOuter)" stroke-width="78"/>
+  <circle cx="600" cy="600" r="258" stroke="url(#steelInner)" stroke-width="6" opacity="0.9"/>
+  <circle cx="600" cy="600" r="246" fill="url(#glassCore)"/>
+
+  <ellipse cx="600" cy="600" rx="186" ry="150" fill="#A5AEBB" fill-opacity="0.12"/>
+  <ellipse cx="600" cy="600" rx="150" ry="122" stroke="#EFF3F8" stroke-opacity="0.35" stroke-width="2"/>
+
+  <ellipse cx="510" cy="470" rx="220" ry="154" fill="url(#highlight)"/>
+  <path d="M345 690C425 746 522 779 600 779C684 779 788 742 864 676" stroke="#F8FBFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+  <path d="M370 735C444 777 524 798 600 798C678 798 758 776 829 735" stroke="#B7BFCA" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+</svg>

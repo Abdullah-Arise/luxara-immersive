@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="loopMetal" x1="491" y1="166" x2="714" y2="408" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7FAFF"/>
+      <stop offset="0.4" stop-color="#8B929C"/>
+      <stop offset="0.7" stop-color="#E7ECF3"/>
+      <stop offset="1" stop-color="#7A828D"/>
+    </linearGradient>
+    <linearGradient id="pendantMetal" x1="373" y1="382" x2="850" y2="943" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EEF2F8"/>
+      <stop offset="0.28" stop-color="#8A919B"/>
+      <stop offset="0.52" stop-color="#FCFDFF"/>
+      <stop offset="0.79" stop-color="#747C87"/>
+      <stop offset="1" stop-color="#D8DEE6"/>
+    </linearGradient>
+    <radialGradient id="stone" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(603 666) rotate(90) scale(188)">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#DDE3EC" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#BEC6D3" stop-opacity="0.06"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="600" cy="280" rx="82" ry="98" stroke="url(#loopMetal)" stroke-width="24"/>
+  <path d="M600 362L775 470V686L600 794L425 686V470L600 362Z" stroke="url(#pendantMetal)" stroke-width="42"/>
+  <path d="M600 424L718 493V662L600 731L482 662V493L600 424Z" fill="url(#stone)"/>
+  <path d="M545 442C562 434 581 429 600 429" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M489 620C528 655 563 673 600 673C637 673 672 655 711 620" stroke="#CAD2DE" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+</svg>

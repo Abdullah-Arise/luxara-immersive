@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="braceletMetal" x1="244" y1="266" x2="974" y2="914" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1F4F8"/>
+      <stop offset="0.26" stop-color="#989FA8"/>
+      <stop offset="0.52" stop-color="#FFFFFF"/>
+      <stop offset="0.76" stop-color="#7E8792"/>
+      <stop offset="1" stop-color="#DEE3E9"/>
+    </linearGradient>
+    <radialGradient id="braceletCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 640) rotate(90) scale(320 420)">
+      <stop offset="0" stop-color="#D8DEE8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#C2C9D4" stop-opacity="0.03"/>
+    </radialGradient>
+    <filter id="braceletGlow" x="140" y="220" width="920" height="760" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#braceletGlow)" opacity="0.32">
+    <rect x="320" y="430" width="560" height="280" rx="140" stroke="#E6EBF2" stroke-width="74"/>
+  </g>
+
+  <rect x="320" y="430" width="560" height="280" rx="140" stroke="url(#braceletMetal)" stroke-width="64"/>
+  <rect x="380" y="490" width="440" height="160" rx="80" fill="url(#braceletCore)"/>
+  <rect x="402" y="512" width="396" height="116" rx="58" stroke="#F5F8FC" stroke-opacity="0.4" stroke-width="2"/>
+
+  <path d="M430 500C460 472 505 454 556 448" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="3" stroke-linecap="round"/>
+  <path d="M430 638C475 666 529 682 600 684C671 682 725 666 770 638" stroke="#C2CAD6" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+</svg>
